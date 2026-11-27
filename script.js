@@ -8,15 +8,43 @@ const openBtn = document.getElementById("openBtn");
 // OPEN THE LOVE LETTER
 
 
+
+// SELECT THE NEW ENVELOPE ELEMENTS
+
+const envelopeScreen = document.getElementById("envelopeScreen");
+const envelope = document.getElementById("envelope");
+const waxSeal = document.getElementById("waxSeal");
+
+
+// FIRST CLICK: SHOW THE ENVELOPE
+
 openBtn.addEventListener("click", function() {
 
     intro.style.display = "none";
 
-    letter.style.display = "block";
-
-    typeMessage();
+    envelopeScreen.style.display = "flex";
 
 });
+
+
+// SECOND CLICK: OPEN THE ENVELOPE
+
+waxSeal.addEventListener("click", function() {
+
+    envelope.classList.add("open");
+
+    setTimeout(function() {
+
+        envelopeScreen.style.display = "none";
+
+        letter.style.display = "block";
+
+        typeMessage();
+
+    }, 1500);
+
+});
+
 
 
 // LETTER MESSAGE

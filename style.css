@@ -1,0 +1,184 @@
+
+/* GENERAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #100e0c;
+    color: #f5eee5;
+    font-family: Georgia, serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow-x: hidden;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #302116 0%,
+            #17110d 45%,
+            #100e0c 80%
+        );
+}
+
+/* INTRO SECTION */
+
+.intro {
+    text-align: center;
+    max-width: 600px;
+
+    animation: fadeIn 2s ease;
+}
+
+.subtitle {
+    color: #c49a62;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+
+.intro h1 {
+    font-size: clamp(42px, 8vw, 75px);
+    font-weight: normal;
+    color: #f5e6d0;
+    margin-bottom: 25px;
+}
+
+.intro-text {
+    color: #b8aaa0;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 40px;
+}
+
+/* OPEN LETTER BUTTON */
+
+#openBtn {
+    background: transparent;
+    color: #e6c18a;
+
+    border: 1px solid #b38a53;
+    border-radius: 30px;
+
+    padding: 15px 35px;
+
+    font-size: 14px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: all 0.4s ease;
+}
+
+#openBtn:hover {
+    background: #b38a53;
+    color: #100e0c;
+
+    box-shadow:
+        0 0 15px #b38a53,
+        0 0 35px #b38a5360;
+
+    transform: translateY(-3px);
+}
+
+/* ENTRANCE ANIMATION */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* LOVE LETTER */
+
+.letter {
+    display: none;
+
+    width: 100%;
+    max-width: 650px;
+
+    padding: 50px 40px;
+
+    background: #f2e6d5;
+    color: #33251c;
+
+    border-radius: 4px;
+
+    box-shadow:
+        0 20px 70px #00000080;
+
+    animation: fadeIn 1.5s ease;
+}
+
+.letter-date {
+    color: #9a7650;
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 35px;
+}
+
+.letter h2 {
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.letter-content {
+    font-size: 16px;
+    line-height: 2;
+    color: #514236;
+}
+
+.signature {
+    margin-top: 40px;
+    font-size: 17px;
+    line-height: 1.8;
+    font-style: italic;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .letter {
+        padding: 35px 23px;
+    }
+
+    .letter h2 {
+        font-size: 25px;
+    }
+
+    .letter-content {
+        font-size: 15px;
+    }
+
+}

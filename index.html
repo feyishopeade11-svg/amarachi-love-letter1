@@ -4,89 +4,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>To Amarachi, With Love</title>
+    <title>Feyi ♥ Amarachi</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Opening screen -->
-    <main class="container">
+    <header class="hero">
+        <p class="eyebrow">A LITTLE WORLD OF OUR OWN</p>
 
-        <section class="intro" id="intro">
+        <h1>Feyi <span>♥</span> Amarachi</h1>
 
-            <p class="subtitle">A LITTLE SOMETHING FOR YOU</p>
+        <p class="subtitle">
+            32 pieces. 32 little reasons.
+            One special person.
+        </p>
+    </header>
 
-            <h1>Dear Amarachi</h1>
+    <main>
 
-            <p class="intro-text">
-                There are some things words don't always say...
-                So I made something for you.
-            </p>
+        <section class="chess-section">
 
-            <button id="openBtn">
-                Open your letter ♡
-            </button>
-
-        </section>
-
-
-
-        <!-- ENVELOPE REVEAL SECTION -->
-
-        <section class="envelope-screen" id="envelopeScreen">
-
-            <p class="envelope-caption">
-                A LETTER, SEALED WITH LOVE
-            </p>
-
-            <div class="envelope" id="envelope">
-
-                <div class="envelope-back"></div>
-
-                <div class="envelope-paper"></div>
-
-                <div class="envelope-front"></div>
-
-                <div class="envelope-flap"></div>
-
-                <button class="wax-seal" id="waxSeal"
-                        aria-label="Open Amarachi's letter">
-                    A
-                </button>
-
+            <div class="board-heading">
+                <p>A GAME OF LOVE</p>
+                <span>EST. 2026</span>
             </div>
 
-            <p class="envelope-hint">
-                A little something, just for you. Tap the seal.
-            </p>
-
-        </section>
-
-
-
-        <!-- Love letter section -->
-        <section class="letter" id="letter">
-
-            <p class="letter-date">WRITTEN WITH LOVE</p>
-
-            <h2>My Dearest Amarachi,</h2>
-
-            <div class="letter-content">
-                <p id="typed-message"></p>
+            <div id="chessboard" class="chessboard">
+                <!-- JavaScript will create the 64 squares here -->
             </div>
 
-            <p class="signature">
-                With all my love,<br>
-                Feyi ❤️
+            <p class="instruction">
+                Choose a chess piece to discover a little message.
             </p>
 
         </section>
+
+
+<div class="message-overlay" id="messageOverlay">
+    <div class="message-card">
+
+        <button class="close-message" id="closeMessage"
+                aria-label="Close message">
+            &times;
+        </button>
+
+        <p class="message-eyebrow">A LITTLE NOTE FOR YOU</p>
+
+        <div class="message-heart">♥</div>
+
+        <h2 id="messageTitle">For Amarachi</h2>
+
+        <p class="message-text" id="messageText"></p>
+
+        <p class="message-signature">With love, Feyi.</p>
+
+    </div>
+</div>
+
 
     </main>
-
 
     <script src="script.js"></script>
 
